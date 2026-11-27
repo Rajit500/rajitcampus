@@ -1,6 +1,10 @@
 ---
 title: PST Notes
-pdfFileName: pst-notes.pdf
+pdfList:
+  - label: Download Handwrittten Notes
+    fileName: pst-notes.pdf
+  - label:  Download Hanwritten Fresh Notes
+    fileName: pst-notes1.pdf
 ---
 
 ##  All PST Notes ( Below )

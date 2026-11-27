@@ -31,15 +31,29 @@ export default async function NotePage({ params }) {
       <Link href="/" className="text-sm text-blue-600">← Home</Link>
       <h1 className="mt-3 text-3xl font-bold">{noteInfo.title}</h1>
 
-      {noteInfo.pdfFileName && (
-        <a
-          href={`/pdfs/${noteInfo.pdfFileName}`}
-          download
-          className="mt-4 inline-block rounded-lg bg-blue-600 px-5 py-3 text-white"
-        >
-          Download PDF
-        </a>
-      )}
+      <div className="mt-4 flex flex-wrap gap-3">
+  {noteInfo.pdfFileName && (
+    <a
+      href={`/pdfs/${noteInfo.pdfFileName}`}
+      download
+      className="rounded-lg bg-blue-600 px-5 py-3 text-white"
+    >
+      Download PDF
+    </a>
+  )}
+
+  {noteInfo.pdfList &&
+    noteInfo.pdfList.map((pdfItem) => (
+      <a
+        key={pdfItem.fileName}
+        href={`/pdfs/${pdfItem.fileName}`}
+        download
+        className="rounded-lg bg-blue-600 px-5 py-3 text-white"
+      >
+        {pdfItem.label}
+      </a>
+    ))}
+</div>
 
       <div
         className="note-content mt-8"
