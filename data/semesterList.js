@@ -1,6 +1,6 @@
  export const semesterList = [
   {
-    semesterNumber: 1, subjectCount: 3, emoji: "🌱",
+    semesterNumber: 1, subjectCount: 6, emoji: "🌱",
     subjectList: [
       { subjectId: "pst", subjectTitle: "PST" },
       { subjectId: "english", subjectTitle: "ENGLISH" },
