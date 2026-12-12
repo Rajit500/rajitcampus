@@ -4,7 +4,7 @@
     subjectList: [
       { subjectId: "pst", subjectTitle: "PST" },
       { subjectId: "english", subjectTitle: "ENGLISH" },
-      { subjectId: "computer architecture", subjectTitle: "Computer Architecture" },
+      { subjectId: "ca", subjectTitle: "Computer Architecture" },
       { subjectId: "mathematics", subjectTitle: "Mathematics for Computing" },
       { subjectId: "evs", subjectTitle: "EVS" },
       { subjectId: "iks", subjectTitle: "IKS" },
